@@ -107,7 +107,9 @@ control de calidad están en [`docs/ESTADISTICAS.md`](docs/ESTADISTICAS.md).
 
 ## Licencia y descargo
 
-- Código de `herramientas/`: **MIT**.
-- Texto de `traduccion/` y documentación: **CC BY-NC-SA 4.0**.
+Copyright (C) 2026 Rob1ts.
+
+- Todo el proyecto (herramientas, traducción y documentación): **GNU General
+  Public License v3.0** (ver [`LICENSE`](LICENSE)).
 - No se incluye ni se distribuye ningún archivo del juego. FINAL FANTASY VIII es
   propiedad de Square Enix. Este es un proyecto de fans sin ánimo de lucro.
