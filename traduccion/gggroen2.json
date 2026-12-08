@@ -1,0 +1,21 @@
+[
+ "",
+ "",
+ "",
+ "【Punto de guardado】\nAbre el menú y elige “Guardar”\npara guardar la partida.",
+ "─No está permitido pasar.",
+ "─Los visitantes deben esperarse en la\n{Color25}【sala de visitas del nivel 2】{Color27}.",
+ "Selphie\n─¡{Name34}!",
+ "Zell\n─¡Me alegro de verte, tía!",
+ "Quistis\n─¿Estás bien?",
+ "Irvine\n─La bruja tiene que estar por aquí.",
+ "(Ya no podemos volver atrás...)",
+ "{Name30}\n─Nos espera nuestra enemiga.\nOlvidaos de que la conocéis, de su nombre.{NewPage}─Olvidaos de vuestra relación con ella.\nNada de sentimentalismos.",
+ "{Name30}\n─Si no, no podremos luchar contra ella.\nAl menos, yo no podría.",
+ "{Name30}\n─Ella ha elegido enfrentarse a nosotros,\nconvertirse en nuestra enemiga.{NewPage}─Nosotros también hemos decidido\nluchar. No teníamos opción...\nAl menos, eso es lo que quiero pensar.",
+ "(¿Eh...? Parece que soy\nel único que tiene reparos...)",
+ "{Name30}\n─Hemos llegado hasta aquí. No hace\nfalta que os cuente nada más de mí.",
+ "{Name34}\n─Sí que hace falta.{NewPage}─{Name30}, queremos saber\nlo que piensas, lo que sientes.",
+ "{Name30}\n─Os lo explicaré cuando todo\nhaya terminado. Tendréis que\nsobrevivir para poder oírlo.",
+ "{Name30}\n─Vamos."
+]

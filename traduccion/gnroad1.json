@@ -1,0 +1,9 @@
+[
+ "(¿Qué será este monolito...?\nTiene una inscripción, pero está borrosa.)",
+ "(¿Hm...?\nAquí abajo dice algo...)",
+ "(¿Y este monolito...?\nTiene una inscripción, pero está borrosa...)",
+ "(Ah, aquí abajo dice algo...)",
+ "“¿Cuántos días habrán pasado desde que\nentré en estas ruinas...? Y aún no hallo\nel objeto que me han encomendado buscar.”{NewPage}“Se agota ya mi resistencia física y mental.\n¿Será que no merezco el título de Seed?”{NewPage}“Para quienes el destino traiga a este sitio\ninfame, dejaré anotado el camino que os\nllevará a la salida y a la luz del día.”{NewPage}“Retroceder, avanzar, derecha,\nizquierda, derecha, avanzar...”",
+ "“¿Qué laberinto diabólico es este?\nCreo que he llegado de nuevo al mismo sitio.”{NewPage}“Dejaré aquí anotada mi última\nesperanza de salvación, el camino\na la salida y la libertad.”{NewPage}“Retroceder, avanzar, a la izquierda\ndos veces, avanzar dos veces, a la\nderecha dos veces, avanzar dos veces...”",
+ " ¿Quieres salir del laberinto?\n {Color22}【¡Tu rango Seed bajará un punto!】{Color27}\n Sí.\n No."
+]

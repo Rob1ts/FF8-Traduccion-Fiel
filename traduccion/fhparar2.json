@@ -1,0 +1,19 @@
+[
+"",
+"",
+"",
+"(Este debe ser el sitio del\nque me habló Irvine.)",
+"{Name34}\n─Ah… hay una revista verde por aquí.",
+"(Irvine… ¿en qué estarás pensando?)",
+"{Name30}\n─¿Querías hablar conmigo, verdad?\n¿Hablamos aquí?",
+"{Name30}\n─¿De qué se trata?",
+"{Name34}\n─{Name30}, vas a asumir el mando\ndel Jardín, ¿verdad?{NewPage}─Seguro que es muy duro.",
+"(…¿Pretende presionarme?)",
+"{Name34}\n─Seguro que pasan muchas cosas:\ncosas duras, ganas de quejarte…{NewPage}─Pero hablábamos de que tú te lo\ncallarás todo, te pondrás de morros\ny te preocuparás a solas.",
+"(¿Hablaban de mí?)",
+"{Name34}\n─Todos saben imitarte muy bien.\nHasta yo puedo.",
+"{Name34}\n─Pones arrugas entre las cejas\ny te quedas así…",
+"{Name30}\n─Me voy a casa.",
+"{Name34}\n─¡No, espera! ¡Lo siento!",
+"{Name34}\n─Lo que hablábamos era… esto:{NewPage}que lo que tú piensas no vas a poder\nresolverlo solo…"
+]

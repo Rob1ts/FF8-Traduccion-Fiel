@@ -1,0 +1,18 @@
+# datos del juego y temporales (nunca se suben)
+ext/
+work/
+backup/
+out/
+__pycache__/
+*.pyc
+*.zzz
+*.fs
+*.fi
+*.fl
+main.zzz
+main.zzz.orig
+
+# entorno
+.env
+venv/
+.venv/

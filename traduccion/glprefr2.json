@@ -1,0 +1,21 @@
+[
+ "",
+ "",
+ "",
+ "coronel Caraway\n─Aquélla es la residencia presidencial.{NewPage}─El desfile de la bruja empezará aquí\nuna vez que haya terminado la ceremonia.{NewPage}─Entonces se abrirán las puertas.",
+ "coronel Caraway\n─Intentad pasar desapercibidos\nhasta entonces.{NewPage}─Al menor indicio de jaleo, detendrán\nel desfile. Debemos evitar por todos\nlos medios que eso ocurra.",
+ "coronel Caraway\n─Cuando se abran las puertas, el\n{Color25}【equipo francotirador】{Color27}\nentrará en acción.{NewPage}─La gente y los guardias estarán\npendientes del desfile, y podréis\nmoveros sin problemas.",
+ "coronel Caraway\n─Vosotros esperaréis aquí.",
+ "{Name30}\n─A propósito, coronel.\n¿Por qué la bruja ha decidido\nhacer un desfile así?",
+ "coronel Caraway\n─Quiere desplazarse al Jardín\nde {Loc20}, que ha elegido como\nbase de operaciones.",
+ "(Por eso el Jardín de {Loc20}\nquiere deshacerse de ella...)",
+ "coronel Caraway\n─Va a comenzar.{NewPage}─Yo me vuelvo a casa.\nBuena suerte.",
+ "{Name30}\n─¿Seguro que aquí\nestamos bien?",
+ "Irvine\n─Claro, no te preocupes, tío.",
+ "Irvine\n─Aquí vienen.",
+ "Irvine\n─Hey... esa chica...",
+ "{Name30}\n─¿No es... {Name34}?",
+ "Irvine\n─Huy, huy, huy... Qué chungo...\n¡Tenemos que salvar a {Name34}!",
+ "{Name30}\n─Aún no ha empezado el desfile.\nLas puertas siguen cerradas.",
+ "Irvine\n─¡¿Qué dices?!"
+]

@@ -1,0 +1,16 @@
+[
+"Zell\n─¡Eh, {Name30}!\n¿Estás bien?",
+"{Name34}\n─{Name30}... ¿Estás bien?",
+"Quistis\n─{Name30}, ¿estás bien?",
+"Irvine\n─{Name30}, ¿estás bien?",
+"{Name30}\n─...Sí.",
+"Zell\n─¡He pensado que estabas perdido!\nY tú también, ¿eh? Dime la verdad.",
+"{Name34}\n─Menudo susto nos has dado...{NewPage}─Pero tú también has pasado\nun poco de miedo, ¿a que sí?",
+"Quistis\n─Esta vez sí que\npensé que no lo contabas.{NewPage}─Y tú también habrás sentido\nque estabas en peligro, ¿no?",
+"Irvine\n─Esta vez sí que te las has\nvisto canutas, ¿eh?",
+"(......)\n (Sí, ha sido peligroso.)\n (Ha estado cerca.)\n (...Nada.)",
+"{Name30}\n─Sí, ha sido peligroso, pero ahora\nno es momento de alegrarse.{NewPage}─Puede que los misiles estén\nen camino. No lo olvidéis.",
+"{Name30}\n─Ha sido peligroso{Wait60}...{Wait60}...{Wait60}, creo.\n{Wait40}Pero da igual.{NewPage}─Ahora hay que defender\nel Jardín de los misiles.\nLo demás puede esperar.",
+"{Name30}\n─...Nada.",
+"{Name30}\n─Dejemos eso y sigamos.{NewPage}─No sabemos cuándo\nllegarán los misiles."
+]

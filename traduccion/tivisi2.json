@@ -1,0 +1,22 @@
+[
+ "Presidente Deling\n─Ciudadanos del mundo.{Wait60}\nYo, Vinzer Deling, presidente\nvitalicio de {Loc20},{Wait50} me dirijo\nhoy a ustedes con una propuesta.",
+ "Presidente Deling\n─Nuestro país está dispuesto a poner\nfin a la guerra... a todas las guerras.",
+ "Selphie\n─¿No os lo había dicho yo?\n¡Es una declaración para que\ntodo el mundo viva en paz!",
+ "Presidente Deling\n─No obstante, es un hecho que\nentre {Loc20} y otras naciones\nexisten lamentables problemas\nque requieren solución.",
+ "Presidente Deling\n─A tal fin, he resuelto entablar un sincero\ndiálogo con los dirigentes de esas naciones.{NewPage}─Lo haré a través de una representante,\nuna embajadora que hoy deseo presentar\nante los líderes y los pueblos del mundo.",
+ "Zell\n─¡Hey, hey!\n¿Tanto rollo para presentar\na una embajadora?",
+ "Presidente Deling\n─Se trata de una bruja...",
+ "{Name30}\n─¿Una bruja...?",
+ "Selphie\n─¡Ah!",
+ "Zell\n─¡Seifer!",
+ "Selphie\n─¡Aaah!",
+ "Zell\n─¡La instructora Trepe!",
+ "Quistis\n─¡Manteneos a distancia!",
+ "Zell\n─¿Qué... qué hacemos, {Name30}?",
+ "{Name30}\n─Estamos bajo órdenes\nde los “Búhos”.",
+ "Quistis\n─¿No veis que solo\nlográis excitarlo más?",
+ "{Name30}\n─No tenemos nada que ver con esto.",
+ "Quistis\n─¡Equipo de {Loc24}!",
+ "Quistis\n─¡Si me escucháis, venid de inmediato!{NewPage}─¡Estamos autorizados para\nactuar, y os necesito aquí!",
+ "─Dummy"
+]

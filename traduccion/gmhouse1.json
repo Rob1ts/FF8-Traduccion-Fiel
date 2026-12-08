@@ -1,0 +1,21 @@
+[
+ "Soldado técnico\n─¿Qué queréis?\nEstoy muy ocupado.",
+ "Soldado técnico\n─Oye, ¿no es hora de inspeccionar\nla sala de transformadores?",
+ "Soldado técnico\n─¡Huy sí, tienes razón!{NewPage}─Pero con el lanzamiento de hoy\nno tenemos tiempo de nada.",
+ "Soldado técnico\n─¡Eh, vosotros!\n¿Os puedo encargar un recado?{NewPage}─Decidles a los que están inspeccionando la\n{Color25}【plataforma de elevación】{Color27} que no\nnos esperen, que iremos más tarde.",
+ "Soldado técnico\n─Perdón por la molestia, pero\n¿me haríais el favor?",
+ "Soldado técnico\n─Hasta luego, ¿eh?",
+ "Selphie\n─¡Dicen que ellos también\nestán ocupados y no pueden ir!",
+ "Soldado técnico\n─Ay ay ay...\n¿Y ahora qué hacemos?",
+ "Soldado técnico\n─¿Cómo que qué hacemos?\nNo me lo preguntes a mí...",
+ "Soldado técnico\n─...{Wait40}...{Wait40}...{Wait40}...{Wait40}...{Wait40}...",
+ "Soldado técnico\n─No hay otro remedio.\n¿Os lo puedo encargar a vosotros?",
+ "Soldado técnico\n─¡Nooo, eso no!{NewPage}─¿Y si pasa algo y se entera\nel comandante?",
+ "Soldado técnico\n─Tranquilo, tranquilo.{NewPage}─Lo único que tienen que hacer\nes fijarse si todo funciona, y listo.",
+ "Soldado técnico\n─Bueno, supongo que está\nbien por ser un caso de urgencia.",
+ "Soldado técnico\n─Esa es la situación, compañeros.\n¿Nos haréis este favor?",
+ "Selphie\n─¡Cómo no!",
+ "(¡Estamos de suerte!\nA destrozar se ha dicho...)",
+ "Guardia\n─¡Ahí están!",
+ "Selphie\n─Bueno... Si se ha descubierto\nel pastel, se ha descubierto.{NewPage}─¡Hora de empezar a repartir!"
+]

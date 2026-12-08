@@ -1,0 +1,19 @@
+[
+ "Quistis\n─Oye, {Name30}...\n¿Has luchado con el arqueosaurio\nde la zona de entrenamiento?",
+ "{Name30}\n─¿Con el qué?",
+ "─El arqueosaurio. Es un rival duro,\npero es posible derrotarlo si usas\nun {Color25}【enlace de estado】{Color27}.{NewPage}─Ya que estamos, repasemos la\nteoría de los estados alterados.",
+ "Quistis\n─¿Comprendido?{NewPage}─El arqueosaurio es débil a los ataques\ncon Sueño, de modo que te conviene enlazar\nla magia Morfeo al ataque de estado.",
+ "Quistis\n─Vamos ya al rincón secreto.\nEstá al fondo de la zona de entrenamiento.",
+ "",
+ "Quistis\n─¿Vamos?",
+ "Quistis\n─......",
+ "Quistis\n─¿No me has hecho caso?{NewPage}─¡Te había dicho\nque te cambiaras!",
+ "Quistis\n─{Name30},\nno puedes ir siempre a la tuya.\nNo estás solo en el mundo.",
+ "{Name30}\n─¿Ah, no? ¿Quién lo dice?",
+ "Alumno A\n─Fiuuu... ¡Pensaba que me moría!",
+ "Alumno B\n─Así que esos son los monstruos\nde los que todos hablan...",
+ "Alumno A\n─Si vas a ir, ten cuidado.",
+ "Alumno B\n─Los monstruos atacan de dos en dos.\nEs demasiado para nosotros,\nque aún no somos Seed.",
+ "─La verdad es que me encanta\nla tensión del combate...",
+ "─Si luchas siempre así,\nno pierdes la forma."
+]

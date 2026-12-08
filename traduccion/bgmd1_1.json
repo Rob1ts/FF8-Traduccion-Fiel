@@ -1,0 +1,11 @@
+[
+"{Name30}\n─La cámara de aceite...\nAquí debe haber muchos\n{Color22}【enemigos débiles al fuego】{Color27}.{NewPage}─Si enlazas magia de elemento Fuego,\nla batalla será mucho más fácil.",
+"{Name30}\n─Tenemos la habilidad {Color22}【Ataque ELM】{Color27}...\nSí.\nNo.",
+"{Name30}\n─Con la habilidad {Color22}【Ataque ELM】{Color27}\nse pueden enlazar magias para añadir\npoder elemental al ataque físico.{NewPage}─Por ejemplo, si enlazas {Color22}【Piro】{Color27}\nal {Color22}【Ataque ELM】{Color27}, al atacar\ncon el arma se le suma el\n{Color22}【elemento Fuego】{Color27}.\nAsí llevas ventaja contra\nenemigos débiles al fuego.",
+"{Name30}\n─¿Recordáis cómo se enlaza\nmagia al {Color22}【Ataque ELM】{Color27}?\nNo, hace falta un repaso.\nSí, me acuerdo.",
+"{Name30}\n─Abre el menú con {Icon24}, elige\n{Color22}【Enlaces】{Color27} y luego el {Color22}【personaje】{Color27}\n(por ejemplo, yo, {Name30}).\nAsí llegas a la pantalla de enlaces.{NewPage}─Selecciona {Color22}【Enlaces】{Color27} y después\n{Color22}【Magias】{Color27}. El cursor pasará a la\nventana de 【parámetros】. Si ahí pulsas\nel {Color25}【botón de dirección izquierdo】{Color27},\nverás los {Color22}【enlaces elementales】{Color27}.{NewPage}─Elige el {Color22}【icono de ataque elemental】{Color27}\ny el cursor pasará a las magias\ndel personaje. Selecciona {Color22}【Piro】{Color27},\n{Color22}【Piro+】{Color27}, {Color22}【Piro++】{Color27} u otra,\ny el enlace quedará hecho.",
+"{Name30}\n─Bueno, probemos en la práctica...",
+"{Name30}\n─¿Todo listo?\n(Sí, otro repaso.)\n(¡Listo!)",
+"{Name30}\n─Para saber más sobre los atributos,\nconsulta {Color22}【Guía】-【Ayuda】-【Atributos】{Color27}.",
+"{Name30}\n─Vamos."
+]

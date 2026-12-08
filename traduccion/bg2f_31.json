@@ -1,0 +1,16 @@
+[
+"{Var20}",
+"{Name30}",
+"Soldado de Galbadia",
+"{Icon24} - Puñetazo\n{Icon27} - Defensa\n{Icon26} - Patada",
+"{Icon25} - Golpe letal",
+"Squall{Var20}\nSoldado de Galbadia{Var21}",
+"{Name30}\n─¿Estás bien?",
+"─Sí...",
+"{Name30}\n─La instructora de tu clase\nte espera al final del pasillo.",
+"(¿Qué hago?)\n(Escapo.)\n(Me enfrento a él.)\n(Miro a mi alrededor.)",
+"{Name30}\n─¡No eres rival para mí!",
+"(Pido ayuda a la chica del pasillo.)\n(Pulso el interruptor de emergencia\nde la puerta.)\n(Intento escapar.)\n(Me enfrento a él.)",
+"{Name30}\n─¡Eh! ¡Tú, la chica de antes!",
+"{Name30}\n─Eres un gallina.\nLucha conmigo sin armas."
+]

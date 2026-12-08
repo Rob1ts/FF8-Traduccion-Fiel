@@ -1,0 +1,21 @@
+[
+ "─Encontraréis la {Color25}【sala de visitas】{Color27}\nsubiendo las escaleras\na la derecha del pasillo.",
+ "Trueno\n─Buenas, {Name30}.",
+ "{Name30}\n─¿Qué hacéis aquí?",
+ "Trueno\n─¿Que qué hacemo’ aquí?\n¿No sabe’ que somo’ mensajero’?",
+ "Trueno\n─Traemo’ nueva’ órdene’\ndel director Cid..",
+ "{Name30}\n─¿Qué órdenes?",
+ "Trueno\n─Ni idea.{NewPage}─Se la’ hemo’ dao al tipo\nque manda aquí. Solo cumplimo’\nla’ órdene’ del dire.",
+ "Viento\n─Explicación.",
+ "Trueno\n─Primero teníamo’ que ir a {Loc24}.{NewPage}─Pero lo’ trene’ no funcionan y\ncomo no podíamo’ hacé ná más hemo’\nvenido aquí. Nos hemo’ alegrao\nal sabé que estabai’ aquí.",
+ "Viento\n─¿Seifer?",
+ "Trueno\n─Claro, ¿y Seifer?\n¿No estaba con vosotro’, compadres?",
+ "{Name30}\n─Me parece que Seifer ha muerto...",
+ "{Name30}\n─Según he oído, lo juzgaron en\n{Loc20} y luego lo ejecutaron.",
+ "Viento\n─¡Mentira!",
+ "Trueno\n─¡NOOOOOO!\n¡No puede ser verdá!",
+ "Trueno\n─Seifer no dejaría que lo juzgaran\nasí, por las buena’.{NewPage}─Y mucho meno’ que lo ejecutaran.\nNo sin peleá, ese no e’ nuestro Seifer.",
+ "Viento\n─¡Buscar!",
+ "Trueno\n─Sí, jefa.\nAsí se hará.",
+ "Trueno\n─Hasta otra, {Name30}.{NewPage}─Nos vamo’ a {Loc20}\na buscá a Seifer."
+]

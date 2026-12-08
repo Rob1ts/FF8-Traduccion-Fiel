@@ -1,0 +1,21 @@
+[
+ "Test",
+ "(¡Un barco!\n¿Será de {Loc20}?)",
+ "─Venimos en son de paz.",
+ "─Queremos hablar con el\ndirector Cid. ¿Dónde está?",
+ "Director Cid\n─Aquí estoy.",
+ "─Hemos venido a\nbuscar a Ellone.\nAquí corre peligro.",
+ "Director Cid\n─Me temo que es cierto,\naquí no está segura.",
+ "(¿Ellone?\n¿Aquella niña de Winhill?)",
+ "Director Cid\n─{Name30},\ntú la conoces.{NewPage}─Ve a buscarla. Está en\nalgún lugar del “jardín”.",
+ "(¿Quiénes son estos tipos?\n¿Qué relación tienen con Ellone?)",
+ "Director Cid\n─¿{Name30}?",
+ "{Name30}\n─Sí, señor.",
+ "Director Cid\n─Ve a buscar a Ellone.",
+ "Shu\n─Te ayudaré a buscarla.",
+ "─.........",
+ "─Tienes que encontrarla.",
+ "(¿Por qué la gente depende\ntanto de los demás?)",
+ "(Cada uno tendría que ocuparse\nde sí mismo...)",
+ "(Hasta ahora he salido adelante sin\nla ayuda de nadie. Siempre he vivido así\ny me ha ido bien.)"
+]

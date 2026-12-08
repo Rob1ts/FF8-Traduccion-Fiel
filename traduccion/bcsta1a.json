@@ -1,0 +1,22 @@
+[
+"Soldado de Galbadia\n─¿Qué hacéis en la estación?\nSi no tenéis nada que hacer,\nno andéis por aquí.",
+"─Si recordáis algo, id al hotel\ny decídselo al {Color23}comandante{Color27}.",
+"Soldado de Galbadia\n─¡No preguntéis tonterías\ncomo cuándo os liberarán!",
+"─Hubo un mecánico al que\nle rompieron el brazo por\nhacer esa misma pregunta.",
+"Soldado de Galbadia\n─Ay... Me duele el estómago\ny no he comido nada desde ayer.{NewPage}─Tengo tanta hambre que no puedo\nni andar bien. Ay, ay, ay...",
+"Dependienta\n─No compréis demasiado.\nHay que usarlas con cuidado.",
+"─No compréis demasiado.\nHay que...{Wait40} ¿Buscáis a alguien?",
+"─He oído que había alguien\ndurmiendo detrás de un coche\ndel ejército...{NewPage}─¿Va por ahí la cosa?",
+"Soldado de Galbadia\n─¡Deprisa! ¡Deprisa!\n¡Vamos a llegar tarde al relevo!",
+"─¡Deprisa, hombre!\n¡El superior nos va a reñir!",
+"Soldado de Galbadia\n─Así me voy a oxidar.\nNecesito entrar en acción.",
+"─A ver si viene alguien más\na quejarse. Le daría una paliza\nque no se olvidaría.",
+"Soldado de Galbadia\n─Yo, con el mejor entrenamiento,\nno puedo ni armar jaleo en esta\nciudad de pacotilla.",
+"─Me gustaría ir a una ciudad\ngrande como Timber\ny liarla bien.",
+"Soldado de Galbadia\n─¿El {Color22}capitán{Color27}?\n¡Es la hora de su sies...!",
+"─...Ejem, me he equivocado.\n¡Es la hora de su ronda!",
+"─Como siempre, está ocupado\npatrullando. ¡No lo molestéis!",
+"Soldado de Galbadia\n─Bueno...{Wait40} esto...{Wait40} o sea...{Wait40}",
+"─...La mano derecha de Seifer,\nel caballero de la bruja.\nEse es Trueno.",
+"─En resumidas cuentas:\nhace cosas que nosotros\nni soñaríamos."
+]

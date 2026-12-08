@@ -1,0 +1,11 @@
+[
+ "“Se usará presión de vapor de reserva\n{Color23}4{Color27} para desbloquear la puerta\ndel Nivel 2.”",
+ "{Color23}{xb6}{Color22}Presión de vapor actual{Color23}{xb6}\n{Color2D}■■■■■■■■■■     {Color25}16\n{Color2D}■■■■■■{Color21}□□□□   {Color22}¯{Color21}20{Color22}¯\n{Color22}===================={Color27}\n¿Cuánta presión de vapor utilizará?\n4\n2\n1",
+ "{Color2B}{xb6}{Color22}Consumo de 4{Color2B}{xb6}\n{Color25}■■■■■■■■■■     {Color2B}12\n{Color25}■■{Color2B}■■■■{Color21}□□□□   {Color22}¯{Color21}20{Color22}¯\n{Color22}===================={Color27}\n¿Correcto?\nSí.\nNo.",
+ "{Color2B}{xb6}{Color22}Consumo de 2{Color2B}{xb6}\n{Color25}■■■■■■■■■■     {Color2B}14\n{Color25}■■■■{Color2B}■■{Color21}□□□□   {Color22}¯{Color21}20{Color22}¯\n{Color22}===================={Color27}\n¿Correcto?\nSí.\nNo.",
+ "{Color2B}{xb6}{Color22}Consumo de 1{Color2B}{xb6}\n{Color25}■■■■■■■■■■     {Color2B}15\n{Color25}■■■■■{Color2B}■{Color21}□□□□   {Color22}¯{Color21}20{Color22}¯\n{Color22}===================={Color27}\n¿Correcto?\nSí.\nNo.",
+ "{Color23}{xb6}{Color22}Operación finalizada{Color23}{xb6}\n{Color25}■■■■■■■■■■     {Color25}12\n{Color25}■■{Color21}□□□□□□□□   {Color22}¯{Color21}20{Color22}¯",
+ "{Color23}{xb6}{Color22}Operación finalizada{Color23}{xb6}\n{Color25}■■■■■■■■■■     {Color25}14\n{Color25}■■■■{Color21}□□□□□□   {Color22}¯{Color21}20{Color22}¯",
+ "{Color23}{xb6}{Color22}Operación finalizada{Color23}{xb6}\n{Color25}■■■■■■■■■■     {Color25}15\n{Color25}■■■■■{Color21}□□□□□   {Color22}¯{Color21}20{Color22}¯",
+ "“Abriendo la compuerta al Nivel 3.”"
+]

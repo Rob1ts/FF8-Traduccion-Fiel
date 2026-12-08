@@ -1,0 +1,22 @@
+[
+ "Test",
+ "",
+ "",
+ "",
+ "{Name30}\n─.........",
+ "{Name34}\n─Ha sido bastante\npeligroso, ¿verdad?",
+ "{Name30}\n─Supongo que sí.",
+ "Irvine\n─Ya decía yo que el brazo\niba muy lento...{NewPage}─¡Es que había una\nalerta de fuga!",
+ "{Name34}\n─¿{Name30}?",
+ "{Name30}\n─No lo entiendo...",
+ "{Name30}\n─¿Lo normal es que\nesté así, a ras del suelo?",
+ "Irvine\n─Así parece, macho.{NewPage}─Por eso solo se puede\nentrar y salir por aquí.",
+ "{Name30}\n─Ya lo entiendo...",
+ "{Name34}\n─{Name30}, ¿de verdad estás bien?",
+ "{Name30}\n─Salgamos de aquí.",
+ "Selphie\n─Yo quiero subirme\nal amarillo...",
+ "Quistis\n─Iré contigo.",
+ "{Name34}\n─¡Y yo!",
+ "Irvine\n─¡He... hey!",
+ "Zell\n─Venga, Irvine."
+]
