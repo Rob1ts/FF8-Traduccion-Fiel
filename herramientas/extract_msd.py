@@ -10,7 +10,7 @@ names=[os.path.basename(n.replace('\\','/')).lower() for n in outer.names]
 by={n:i for i,n in enumerate(names)}
 
 fields=[n[:-3] for n in names if n.endswith('.fs')]
-stats={'fields':0,'msd':0,'missing':[]}
+stats={'fields':0,'msd':0,'missing':[],'failed':[]}
 manifest=[]
 for idx,base in enumerate(fields):
     if base+'.fl' not in by or base+'.fi' not in by:
@@ -32,6 +32,7 @@ for idx,base in enumerate(fields):
             try:
                 d=a.get(bn)
             except Exception as e:
+                stats['failed'].append((base,bn,str(e)))
                 continue
             if len(d)>0:
                 got[key+'.'+lang]=d
@@ -39,11 +40,17 @@ for idx,base in enumerate(fields):
     outdir=os.path.join('out/msd_raw',base)
     os.makedirs(outdir,exist_ok=True)
     for k,d in got.items():
-        open(os.path.join(outdir,k+'.msd'),'wb').write(d)
+        with open(os.path.join(outdir,k+'.msd'),'wb') as fp:
+            fp.write(d)
         stats['msd']+=1
     manifest.append({'field':base,'files':list(got.keys())})
     if idx%100==0: print(idx,base,flush=True)
 
-json.dump(manifest,open('out/manifest.json','w'),indent=0)
+with open('out/manifest.json','w',encoding='utf-8') as fp:
+    json.dump(manifest,fp,indent=0)
 print(stats['fields'],'fields',stats['msd'],'msd')
 print('missing fields',len(stats['missing']))
+if stats['failed']:
+    print('msd que no se pudieron leer',len(stats['failed']))
+    for base,bn,why in stats['failed'][:10]:
+        print('  ',base,bn,why)

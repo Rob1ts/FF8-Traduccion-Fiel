@@ -66,7 +66,8 @@ def main():
     fails = []
     for p in sorted(glob.glob(os.path.join(a.trans, '*.json'))):
         f = os.path.basename(p)[:-5]
-        tr = json.load(io.open(p, encoding='utf-8'))
+        with io.open(p, encoding='utf-8') as fp:
+            tr = json.load(fp)
         try:
             inner = st.open_inner(f)
             cur = [C.dec_west(x) for x in C.msd_texts(inner.get(f + '_es.msd'))]

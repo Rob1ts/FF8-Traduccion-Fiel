@@ -31,7 +31,8 @@ def main():
     pending = []
     for p in files:
         f = os.path.basename(p)[:-5]
-        tr = json.load(io.open(p, encoding='utf-8'))
+        with io.open(p, encoding='utf-8') as fp:
+            tr = json.load(fp)
         inner = store.open_inner(f)
         key = (f + '_es.msd').lower()
         cur = [C.dec_west(x) for x in C.msd_texts(inner.get(key))]
@@ -49,12 +50,18 @@ def main():
         store.close()
         return 1
     if a.write:
+        done = 0
         try:
             for f, n, cap, new in pending:
                 patch_field(store, f, 'es', new)
-        finally:
+                done += 1
+        except Exception:
+            # el indice en memoria ya apunta a las entradas escritas: guardarlo
+            # en close() deja field.fi y field.fs coherentes aunque falle algo
             store.close()
-        print('aplicados: %d' % len(pending))
+            raise
+        store.close()
+        print('aplicados: %d' % done)
     else:
         store.close()
         print('(simulacion; usa --write para aplicar)')

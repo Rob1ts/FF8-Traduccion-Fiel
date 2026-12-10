@@ -3,7 +3,7 @@ import sys, os, struct, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from fslib import Archive, lz4_block_decompress
+from fslib import Archive, lz4_block_decompress, lzss_decompress
 from lz4pack import pack_lz4_entry
 
 FIELD_DIR = os.path.join(ROOT, 'ext', 'data')
@@ -18,10 +18,13 @@ class FieldStore:
         src_fi = os.path.join(FIELD_DIR, 'field.fi')
         work_fi = os.path.join(WORK, 'field.fi')
         if os.path.exists(work_fi):
-            self.fi = bytearray(open(work_fi, 'rb').read())
+            with open(work_fi, 'rb') as f:
+                self.fi = bytearray(f.read())
         else:
-            self.fi = bytearray(open(src_fi, 'rb').read())
-        self.fl = open(os.path.join(FIELD_DIR, 'field.fl'), 'rb').read()
+            with open(src_fi, 'rb') as f:
+                self.fi = bytearray(f.read())
+        with open(os.path.join(FIELD_DIR, 'field.fl'), 'rb') as f:
+            self.fl = f.read()
         self.names = [n for n in self.fl.decode('cp1252').split('\r\n') if n]
         self.index = {os.path.basename(n.replace('\\', '/')).lower(): i for i, n in enumerate(self.names)}
         src = os.path.join(FIELD_DIR, 'field.fs')
@@ -46,6 +49,9 @@ class FieldStore:
         blob = self.fp.read(usize)
         if comp == 0:
             return blob
+        if comp == 1:
+            csize = struct.unpack_from('<I', blob, 0)[0]
+            return lzss_decompress(blob[4:4 + csize], out_size=usize)
         if comp == 2:
             sec = struct.unpack_from('<I', blob, 0)[0]
             u2 = struct.unpack_from('<I', blob, 8)[0]
@@ -70,7 +76,8 @@ class FieldStore:
 
     def close(self):
         self.fp.close()
-        open(os.path.join(WORK, 'field.fi'), 'wb').write(self.fi)
+        with open(os.path.join(WORK, 'field.fi'), 'wb') as f:
+            f.write(self.fi)
         # field.fl unchanged
 
 
@@ -88,6 +95,7 @@ def patch_field(store, field, lang, new_msd):
         raise ValueError('%s %s too long: %d > %d' % (field, lang, len(new_msd), usize))
     fs[off:off + usize] = new_msd + b'\x00' * (usize - len(new_msd))
     newfs = bytes(fs)
-    assert len(newfs) == len(a.fs)
+    if len(newfs) != len(a.fs):
+        raise ValueError('%s: tamano interno cambiado %d != %d' % (field, len(newfs), len(a.fs)))
     store.write_entry(field + '.fs', newfs)
     return usize, len(new_msd)

@@ -35,7 +35,8 @@ def main():
             f.seek(e[1])
             data = f.read(e[2])
             dst = os.path.join(a.out, name.split('\\')[-1])
-            open(dst, 'wb').write(data)
+            with open(dst, 'wb') as out:
+                out.write(data)
             print('%-16s %10d bytes -> %s' % (name, len(data), dst))
     return 0
 

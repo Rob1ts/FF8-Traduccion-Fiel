@@ -11,7 +11,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import ff8codec as C
-from fslib import Archive
+from fslib import Archive, open_archive
 from packfield import FieldStore
 
 
@@ -20,11 +20,7 @@ def main():
     files = sorted(glob.glob(os.path.join(ROOT, 'traduccion', '*.json')))
     print('campos a verificar:', len(files))
 
-    orig_fi = open(os.path.join(ROOT, 'ext', 'data', 'field.fi'), 'rb').read()
-    orig_fl = open(os.path.join(ROOT, 'ext', 'data', 'field.fl'), 'rb').read()
-    orig_fs = open(os.path.join(ROOT, 'ext', 'data', 'field.fs'), 'rb').read()
-    ao = Archive(orig_fi, orig_fl, orig_fs)
-
+    ao = open_archive(os.path.join(ROOT, 'ext', 'data', 'field'))
     ok = True
     for p in files:
         f = os.path.basename(p)[:-5]

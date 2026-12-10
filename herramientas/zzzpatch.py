@@ -16,9 +16,13 @@ def write_index(fp, ents, index_len):
     buf = bytearray()
     buf += struct.pack('<I', len(ents))
     for name, off, size in ents:
-        nb = name.encode('cp1252')
+        # los nombres se leyeron con 'replace' (cp1252): latin-1 conserva los
+        # bytes originales aunque hubiera alguno no decodificable
+        nb = name.encode('latin-1')
         buf += struct.pack('<I', len(nb)) + nb + struct.pack('<QI', off, size)
-    assert len(buf) == index_len, (len(buf), index_len)
+    if len(buf) != index_len:
+        raise ValueError('indice reconstruido de %d bytes, se esperaban %d'
+                         % (len(buf), index_len))
     fp.seek(0)
     fp.write(buf)
 
@@ -29,7 +33,8 @@ def patch(zzz, replacements, backup_dir='backup'):
         idx = {e[0].lower(): e for e in ents}
         fp.seek(0)
         orig_index = fp.read(index_len)
-        open(os.path.join(backup_dir, 'zzz_index.bin'), 'wb').write(orig_index)
+        with open(os.path.join(backup_dir, 'zzz_index.bin'), 'wb') as bf:
+            bf.write(orig_index)
         log = {}
         for name, data in replacements.items():
             e = idx.get(name.lower())
@@ -42,11 +47,11 @@ def patch(zzz, replacements, backup_dir='backup'):
             e[1], e[2] = off, len(data)
             log[name].update({'new_off': off, 'new_size': len(data)})
         write_index(fp, ents, index_len)
-    json.dump(log, open(os.path.join(backup_dir, 'zzz_patch_log.json'), 'w'), indent=1)
+    with open(os.path.join(backup_dir, 'zzz_patch_log.json'), 'w') as lf:
+        json.dump(log, lf, indent=1)
     return log
 
 def restore(zzz, backup_dir='backup'):
-    with open(zzz, 'r+b') as fp:
-        orig = open(os.path.join(backup_dir, 'zzz_index.bin'), 'rb').read()
+    with open(zzz, 'r+b') as fp, open(os.path.join(backup_dir, 'zzz_index.bin'), 'rb') as bf:
         fp.seek(0)
-        fp.write(orig)
+        fp.write(bf.read())

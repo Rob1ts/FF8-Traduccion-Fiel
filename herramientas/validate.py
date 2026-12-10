@@ -18,13 +18,18 @@ def jp_dynamic(jp):
 
 
 def check(field, verbose=True):
-    rows = {r['i']: r for r in json.load(open('out/corpus.jsonl', encoding='utf-8')) if r['f'] == field}
+    rows = {}
+    with open('out/corpus.jsonl', encoding='utf-8') as fp:
+        for r in json.load(fp):
+            if r['f'] == field:
+                rows[r['i']] = r
     path = 'traduccion/%s.json' % field
     if not os.path.exists(path):
         path = 'out/trans/%s.json' % field
     if not os.path.exists(path):
         return ['missing translation file'], []
-    tr = json.load(open(path, encoding='utf-8'))
+    with open(path, encoding='utf-8') as fp:
+        tr = json.load(fp)
     orig = [r for i, r in sorted(rows.items())]
     errs = []
     warns = []

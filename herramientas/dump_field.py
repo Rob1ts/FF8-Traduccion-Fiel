@@ -12,7 +12,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import ff8codec as C
-from fslib import Archive
+from fslib import Archive, open_archive
 
 
 def main():
@@ -23,15 +23,14 @@ def main():
     a = ap.parse_args()
 
     d = os.path.join(ROOT, 'ext', 'data')
-    outer = Archive(open(os.path.join(d, 'field.fi'), 'rb').read(),
-                    open(os.path.join(d, 'field.fl'), 'rb').read(),
-                    open(os.path.join(d, 'field.fs'), 'rb').read())
+    outer = open_archive(os.path.join(d, 'field'))
     inner = Archive(outer.get(a.campo + '.fi'), outer.get(a.campo + '.fl'),
                     outer.get(a.campo + '.fs'))
     jp = [C.dec_jp(x) for x in C.msd_texts(inner.get(a.campo + '_jp.msd'))]
     es = [C.dec_west(x) for x in C.msd_texts(inner.get(a.campo + '_es.msd'))]
-    tr = json.load(io.open(os.path.join(ROOT, 'traduccion', a.campo + '.json'),
-                           encoding='utf-8'))
+    with io.open(os.path.join(ROOT, 'traduccion', a.campo + '.json'),
+                 encoding='utf-8') as fp:
+        tr = json.load(fp)
 
     hi = a.hasta if a.hasta is not None else max(len(jp), len(es), len(tr))
     print('%s: jp %d / es %d / tr %d' % (a.campo, len(jp), len(es), len(tr)))

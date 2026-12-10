@@ -50,7 +50,8 @@ def main():
         if not os.path.exists(p):
             print('falta', p)
             return 1
-        new_data[name] = open(p, 'rb').read()
+        with open(p, 'rb') as fp:
+            new_data[name] = fp.read()
 
     with open(a.game, 'rb') as fp:
         for name in ENTRIES:

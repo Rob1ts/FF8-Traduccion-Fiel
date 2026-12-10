@@ -14,6 +14,8 @@ def lz4_compress(src):
         if ref is not None and 0 < i - ref <= 65535:
             ml = 4
             maxml = min(n - i, 65535 + 4)
+            # ref < i (offset > 0) y ml < n - i, asi que ref + ml < n: nunca se
+            # sale de src aunque el match se solape con lo ya emitido
             while ml < maxml and src[ref + ml] == src[i + ml]:
                 ml += 1
             lit = i - anchor

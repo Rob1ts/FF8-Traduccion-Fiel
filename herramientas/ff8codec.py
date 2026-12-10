@@ -17,6 +17,9 @@ for i in range(26):
     WEST[0x5f + i] = chr(ord('a') + i)
 UP = "\u00c0\u00c1\u00c2\u00c4\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d1\u00d2\u00d3\u00d4\u00d6\u00d9\u00da\u00db\u00dc\u0152\u00df"
 LO = "\u00e0\u00e1\u00e2\u00e4\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f1\u00f2\u00f3\u00f4\u00f6\u00f9\u00fa\u00fb\u00fc\u0153"
+# UP tiene 25 glifos (0x79-0x91) y LO 24 (0x91-0xA8): el ultimo de UP (\u00df)
+# comparte el slot 0x91 con el primero de LO (\u00e0), asi que LO gana ahi.
+# Es la tabla del juego: \u00df no se puede codificar y \u00e0 se decodifica desde 0x91.
 for i, c in enumerate(UP):
     WEST[0x79 + i] = c
 for i, c in enumerate(LO):
@@ -44,9 +47,11 @@ def _load_jp_tables(path=None):
         import os
         here = os.path.dirname(os.path.abspath(__file__))
         path = os.path.join(here, 'sysfnt_jp.txt')
-    raw = open(path, 'rb').read().decode('utf-8')
+    with open(path, 'rb') as fp:
+        raw = fp.read().decode('utf-8')
     items = re.findall(r'"((?:[^"\\]|\\.)*)"', raw)
-    return [items[i * 224:(i + 1) * 224] for i in range(3)] + [items[672:]]
+    # tablas 0, 1 y 2: 224 glifos cada una; la tabla 3 es el resto
+    return [items[i * 224:(i + 1) * 224] for i in range(3)] + [items[3 * 224:]]
 
 JP_TABLES = None
 def jp_tables():
@@ -157,36 +162,17 @@ def dec_west(bs, strict=False):
 
 
 def dec_jp(bs):
+    """Decodifica texto japonés.
+
+    0x00 termina; 0x19/0x1A/0x1B introducen las tablas JP 1/2/3; 0x1C un kanji
+    del tipo de letra del campo ({JpNNN}); el resto de bytes de control son de
+    dos bytes y se muestran como {xXXYY}. Un byte normal es un glifo de la
+    tabla 0.
+    """
     tabs = jp_tables()
     out = []
     i = 0
     n = len(bs)
-    while i < n:
-        c = bs[i]; i += 1
-        if c == 0:
-            break
-        if c in (0x19, 0x1a, 0x1b):
-            if i < n:
-                o = bs[i]; i += 1
-                if o >= 0x20:
-                    t = tabs[c - 0x19 + 1]
-                    out.append(t[o - 0x20] if o - 0x20 < len(t) else '{x%02x%02x}' % (c, o))
-                else:
-                    out.append('{x%02x%02x}' % (c, o))
-            else:
-                out.append('{x%02x}' % c)
-        else:
-            out.append(dec_west(bytes([c]) + bs[i:] if False else bytes([c])))
-    # the loop above is wrong for multibyte; redo properly below
-    return _dec_jp_full(bs)
-
-
-def _dec_jp_full(bs):
-    tabs = jp_tables()
-    out = []
-    i = 0
-    n = len(bs)
-    two = {0x03, 0x04, 0x05, 0x06, 0x09, 0x0a, 0x0b, 0x0c, 0x0e}
     while i < n:
         c = bs[i]
         if c == 0:
@@ -202,8 +188,7 @@ def _dec_jp_full(bs):
                     out.append('{x%02x%02x}' % (c, o))
             else:
                 out.append('{x%02x}' % c)
-            continue
-        if c == 1:
+        elif c == 1:
             out.append('{NewPage}'); i += 1
         elif c == 2:
             out.append('\n'); i += 1
@@ -229,7 +214,6 @@ def _dec_jp_full(bs):
 
 
 # ---------- encoder ----------
-TOKEN = re.compile(r'\{([A-Za-z0-9]+)\}|\\n')
 
 def enc_west(s):
     out = bytearray()

@@ -32,18 +32,24 @@ def lz4_block_decompress(src, out_size):
         lit=token>>4
         if lit==15:
             while True:
+                if i>=n: raise ValueError('lz4: longitud de literales truncada')
                 b=src[i]; i+=1; lit+=b
                 if b!=255: break
+        # el ultimo tramo de literales suele pasarse en 4 bytes (marcador de fin
+        # recortado): se copia lo que quede y se sale, como hace el juego
         out += src[i:i+lit]; i+=lit
         if i>=n: break
+        if i+2>n: raise ValueError('lz4: offset truncado')
         off=src[i]|(src[i+1]<<8); i+=2
         mlen=token&0xF
         if mlen==15:
             while True:
+                if i>=n: raise ValueError('lz4: longitud de match truncada')
                 b=src[i]; i+=1; mlen+=b
                 if b!=255: break
         mlen+=4
         start=len(out)-off
+        if off==0 or start<0: raise ValueError('lz4: offset invalido %d' % off)
         for k in range(mlen):
             out.append(out[start+k])
     if out_size and len(out)>out_size:
@@ -80,9 +86,9 @@ class Archive:
         return self.names
 
 def open_archive(base):
-    fi=open(base+'.fi','rb').read()
-    fl=open(base+'.fl','rb').read()
-    fs=open(base+'.fs','rb').read()
+    with open(base+'.fi','rb') as f: fi=f.read()
+    with open(base+'.fl','rb') as f: fl=f.read()
+    with open(base+'.fs','rb') as f: fs=f.read()
     return Archive(fi,fl,fs)
 
 if __name__=='__main__':
